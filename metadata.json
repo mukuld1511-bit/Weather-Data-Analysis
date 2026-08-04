@@ -1,0 +1,6 @@
+{
+  "name": "Weather & Climate Analysis",
+  "description": "Delhi 4-year climate analysis mobile dashboard and Flutter codebase generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
